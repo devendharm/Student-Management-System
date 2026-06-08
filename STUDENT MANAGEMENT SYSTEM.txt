@@ -1,0 +1,18 @@
+STUDENT MANAGEMENT SYSTEM
+
+Objective:
+To develop a console-based Student Management System in C++.
+
+Features:
+- Add Student
+- Display Students
+- Search Student
+- Update Student
+- Delete Student
+
+Technology:
+- C++
+- File Handling
+
+Outcome:
+A system that manages student records and stores data permanently.
